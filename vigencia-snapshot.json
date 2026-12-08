@@ -1,6 +1,6 @@
 {
  "version": 2,
- "checked": "2026-12-01",
+ "checked": "2026-12-08",
  "sources": {
   "fnr": {
    "url": "https://www.fnr.gub.uy/normativas-2/",
@@ -85,7 +85,8 @@
     "https://www.fnr.gub.uy/wp-content/uploads/2025/01/n_endovascular_mav_ac.pdf",
     "https://www.fnr.gub.uy/wp-content/uploads/2026/05/n_trat_gaucher.pdf",
     "https://www.fnr.gub.uy/wp-content/uploads/2026/09/n_trat_fibrosis_pulmonar.pdf",
-    "https://www.fnr.gub.uy/wp-content/uploads/2026/09/n_trat_lh.pdf"
+    "https://www.fnr.gub.uy/wp-content/uploads/2026/09/n_trat_lh.pdf",
+    "https://www.fnr.gub.uy/wp-content/uploads/2026/12/n_tras_pulmonar.pdf"
    ]
   },
   "ftm": {
